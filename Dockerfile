@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25.0.5_8-jdk-alpine-3.23@sha256:9c835a4ba215132c44248947376e270323ccca5a770248dd5cdf6c1711ebfa1f
+FROM eclipse-temurin:25.0.5.1_2-jdk-alpine-3.23@sha256:6170e653e8d7077550dbbd75efa3a45c4828272474665bd1580f6300e5a0430f
 
 VOLUME /data
 VOLUME /conf
