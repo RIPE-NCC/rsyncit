@@ -41,7 +41,7 @@ variables:
   TERM: dumb
 
 default:
-  image: gradle:9.9.2-jdk25@sha256:a16370cdf4fab2bdec80810ba7f7d577fc2ce86eb1332b067031fcc19d947ed5
+  image: gradle:9.9.3-jdk25@sha256:5ba18724dc18ee52d75594e4e90ae46f493fc301c1c0206e9ae4a430028ab657
 
 # Cache per repository (not shared between forks?).
 cache: &global_cache
